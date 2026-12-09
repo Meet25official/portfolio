@@ -1,0 +1,24 @@
+
+# Dependencies
+node_modules/
+py_modules/
+
+# Next.js
+.next/
+out/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Build
+build/
+dist/
+
+# System files
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
